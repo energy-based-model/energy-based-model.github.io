@@ -666,6 +666,49 @@ html{font-size:100%}
 
 		<div class="row" role="listitem">
 			<div class="col-md-3">
+				<img class="img-fluid img-rounded" src="./files/paper/26-ems/energy-minimization-search.png" alt="A shared energy landscape connects examples of reasoning and planning tasks" loading="lazy" decoding="async">
+			</div>
+			<div class="col-md-9">
+			<h3 class="paper-title">Unifying Reasoning and Planning through Energy Minimization</h3>
+			<a href="https://axr2718.github.io/">Adrian Rodriguez</a>,
+			<a href="https://www.linkedin.com/in/angelica-hailin-kim-966342203">Angelica Kim</a>,
+			<a href="https://yunhuiguo.github.io/">Yunhui Guo</a>,
+			<a href="https://yilundu.github.io/">Yilun Du</a>
+			<br>
+			<b><a href="https://neurips.cc/virtual/2026/poster/154954" target="_blank" rel="noopener noreferrer">NeurIPS 2026</a></b> <br>
+			<a href="https://energy-based-model.github.io/ems/" target="_blank" rel="noopener noreferrer"> <small>[Project]</small></a>
+			<a href="https://arxiv.org/abs/2612.07853"> <small>[Paper]</small></a>
+			<a href="https://github.com/energy-based-model/ems"> <small>[Code]</small></a>
+			</div>
+			<div class="col-md-12">
+			<br>
+				<p>Energy Minimization Search (EMS) uses the same training framework for reasoning and planning. For each task, Equilibrium Matching learns a time-independent energy function whose values score candidate solutions and whose gradients guide refinement. For reasoning tasks such as graph coloring and crosswords, EMS sums energies for local constraints to search over complete solutions. For planning tasks, it refines paths or continuous trajectories. Inference can use more refinement steps or search over more candidates without retraining. On four reasoning tasks, EMS achieves competitive solution quality with fewer model evaluations and 33–40% fewer parameters than the evaluated diffusion-based energy models.</p>
+			</div>
+		</div><hr>
+
+		<div class="row" role="listitem">
+			<div class="col-md-3">
+				<video autoplay playsinline muted loop controls preload="metadata" aria-label="CPM simulation of 2,160 particles">
+					<source src="./files/paper/26-cpm/compositional-physics-simulation.mp4" type="video/mp4">
+				</video>
+			</div>
+			<div class="col-md-9">
+			<h3 class="paper-title">Generalizable Physics Simulation through Compositional Energy Minimization</h3>
+			<a href="https://alexoarga.github.io/">Alexandru Oarga</a>,
+			<a href="https://yilundu.github.io/">Yilun Du</a>
+			<br>
+			<b><a href="https://neurips.cc/virtual/2026/poster/153653" target="_blank" rel="noopener noreferrer">NeurIPS 2026</a></b> <br>
+			<a href="https://alexoarga.github.io/compositional_physics_simulation/" target="_blank" rel="noopener noreferrer"> <small>[Project]</small></a>
+			<a href="https://alexoarga.github.io/compositional_physics_simulation/assets/neurips_2026_arxiv.pdf"> <small>[Paper]</small></a>
+			</div>
+			<div class="col-md-12">
+			<br>
+				<p>Compositional Potential Minimization (CPM) learns separate energy functions for physical interactions. To predict the next state, the simulator adds the potentials for the interactions present in the scene and minimizes their sum. The same learned potentials can be composed in new configurations and in systems with more interacting objects than those seen in training. CPM improves on graph neural network baselines across 2D, 3D, and particle simulations, including tests in larger systems.</p>
+			</div>
+		</div><hr>
+
+		<div class="row" role="listitem">
+			<div class="col-md-3">
 				<img class="img-fluid img-rounded" src="./files/paper/26-gem/gem.png" style="border:1px solid black" alt="Graph Energy Matching transport and mixing phases, from noisy graphs to molecules" loading="lazy" decoding="async">
 			</div>
 			<div class="col-md-9">
@@ -678,7 +721,7 @@ html{font-size:100%}
 			<a href="https://yilundu.github.io/">Yilun Du†</a>,
 			<a href="https://www.dqbm.uzh.ch/en/research/menze.html">Bjoern Menze†</a>
 			<br>
-			<b><a href="https://arxiv.org/abs/2603.23398" target="_blank" rel="noopener noreferrer">arXiv 2026</a></b> <br>
+			<b><a href="https://neurips.cc/virtual/2026/poster/152480" target="_blank" rel="noopener noreferrer">NeurIPS 2026</a></b> <br>
 			<a href="https://michalbalcerak.ai/graph-energy-matching/" target="_blank" rel="noopener noreferrer"> <small>[Project]</small></a>
 			<a href="https://arxiv.org/abs/2603.23398"> <small>[Paper]</small></a>
 			<a href="https://github.com/m1balcerak/GraphEnergyMatching"> <small>[Code]</small></a>
@@ -1336,6 +1379,8 @@ more than the Transformer++ on language tasks, and EBTs outperform Diffusion Tra
 			'An Energy-Based Perspective on Machine Learning': ['learning', 'generation', 'reasoning', 'composition'],
 			'Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model': ['reasoning', 'learning'],
 			'Scaling Transformer Energy-Based Models for High Quality Image Synthesis': ['generation', 'composition', 'learning'],
+			'Unifying Reasoning and Planning through Energy Minimization': ['reasoning', 'composition'],
+			'Generalizable Physics Simulation through Compositional Energy Minimization': ['reasoning', 'composition'],
 			'Graph Energy Matching: Transport-Aligned Energy-Based Modeling for Graph Generation': ['generation', 'composition', 'learning'],
 			'Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models': ['generation', 'learning'],
 			'Generalizable Reasoning through Compositional Energy Minimization': ['composition', 'reasoning'],
@@ -1429,7 +1474,6 @@ more than the Transformer++ on language tasks, and EBTs outperform Diffusion Tra
 			if (video) {
 				video.controls = true;
 				video.preload = 'metadata';
-				video.removeAttribute('autoplay');
 				if (title) video.setAttribute('aria-label', `Video preview for ${title.textContent.trim()}`);
 			}
 
